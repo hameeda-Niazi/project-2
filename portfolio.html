@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+<link rel="stylesheet" href="index.html">
+<style>
+  body{
+    background-color:rgb(238, 196, 181)
+  }
+  .heading{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: black;
+    
+    
+  }
+  .heading h1{
+    color: orangered;
+  }
+  .heading p{
+    padding-top:5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-left: 300px;
+    padding-right: 300px;
+    
+  }
+  .navbar{
+    padding-top: 50px;
+    text-align: center;
+    
+  }
+  .navbar a{
+    color: orangered;
+    font-size: large;
+    font-weight: 700;
+    
+
+  }
+  .navbar a:hover{
+    cursor: pointer;
+    color: orangered;
+    background: black;
+  }
+  .cards{
+       display: flex;
+       align-items: center;
+       padding-top: 50px;
+       justify-content: center;
+       margin: 10px;
+       padding-left: 80px;
+       padding-right: 30px;
+       gap: 20px;
+       
+ }
+.card{
+  border-radius: 10px;
+  padding: 20px;
+  border: 2px solid orangered;
+  text-align: center;
+  box-shadow: 5px grey;
+}
+.card-img-top {
+    filter: grayscale(0%);
+    transition: 0.4s ease;
+}
+
+.card:hover .card-img-top {
+    filter: grayscale(100%);
+}
+
+
+
+ .card-text{
+  text-align: center;
+  padding: 10px 20px;
+  margin: 0 auto;
+  max-width: 250px;
+  color:black;
+  font-weight: 600;
+ }
+ .card-img-top{
+  justify-content: center;
+  width: 300px;
+  height: 200px
+ }
+</style>
+<body>
+    <div class="heading">
+    <h1>Our Portfolio</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit iure magni laboriosam rem esse beatae Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi quae </p>
+    </div>
+    <div class="navbar">
+        <a href="Random">Random &nbsp; &nbsp;/</a>
+        <a href="Marketing">&nbsp; &nbsp;Marketing  &nbsp; &nbsp; /</a>
+       <a href="App development">&nbsp; &nbsp;App Development &nbsp; &nbsp; /</a>
+        <a href="Package">&nbsp; &nbsp;Package</a>
+    </div>
+     <div class="cards">
+       <div class="card" >
+        
+  <img src="card1.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    
+  
+</div>
+</div>
+<div class="card">
+  <img src="card2.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+   
+  </div>
+</div>
+<div class="card">
+  <img src="card3.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    
+  </div>
+</div>
+</div>
+
+
+</body>
+</html>
